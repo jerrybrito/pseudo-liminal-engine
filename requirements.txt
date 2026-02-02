@@ -1,0 +1,2 @@
+# Requires: post-entropy
+# (Not available on PyPI)
